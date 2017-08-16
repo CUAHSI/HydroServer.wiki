@@ -1,9 +1,5 @@
 [Getting HydroServer](/CUAHSI/HydroServer/wiki/Getting-HydroServer), [Presentations and Publications](/CUAHSI/HydroServer/wiki/Presentations-and-Publications), [Training Materials](/CUAHSI/HydroServer/wiki/Training-Materials)
-
 * * *
-
-[dgdfgfd](http://his.cuahsi.org/conference2011/ "CUAHSI Hydrologic Data and Information Systems Conference")
-
 # Project Summary
 
 ![hydroserver.png](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119365 "hydroserver.png")  
