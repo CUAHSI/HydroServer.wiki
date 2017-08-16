@@ -2,19 +2,19 @@
 * * *
 # Project Summary
 
-![hydroserver.png](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119365 "hydroserver.png")  
+![hydroserver.png](https://github.com/CUAHSI/HydroServer/blob/master/docs/Home_hydroserver.png?raw=true)  
 HydroServer is a set of software applications for publishing hydrologic datasets for an experimental watershed or site on the Internet.  We are working toward creating software components that leverage commercial software such as Microsoft SQL Server and ESRI's ArcGIS Server as well as versions that run on more open platforms using Linux and open relational database management systems like MySQL.
 
 ## Building the HydroServer Team
 
-This is an open project that is actively seeking partners to help with coding and testing. If you are interested in working with us on the project, please introduce yourself using the [Discussions](http://hydroserver.codeplex.com/Thread/List.aspx) page. Also, you may want to take a quick look at the [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home) that introduce and describe the project. We look forward to meeting you and working with you on this project!
+This is an open project that is actively seeking partners to help with coding and testing. If you are interested in working with us on the project, please introduce yourself using the [Discussions](http://hydroserver.codeplex.com/Thread/List.aspx) page. Also, you may want to take a quick look at the [Presentations and Publications](/CUAHSI/HydroServer/wiki/Presentations-and-Publications) that introduce and describe the project. We look forward to meeting you and working with you on this project!
 
 *   Go to the [Discussions Page](http://hydroserver.codeplex.com/Thread/List.aspx) to introduce yourself
-*   Look at the [Documentation](/documentation?referringTitle=Home) for HydroServer users and developers
+*   Look at the [Documentation](/CUAHSI/HydroServer/wiki/Documentation) for HydroServer users and developers
 
 ## CUAHSI HIS Project Overview
 
-![hisprojectoverview.png](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119323 "hisprojectoverview.png")
+![hisprojectoverview.png](https://github.com/CUAHSI/HydroServer/blob/master/docs/Home_hisprojectoverview.png?raw=true)
 
 The U.S. National Science Foundation supported Consortium of Universities for the Advancement of Hydrologic Sciences (CUAHSI - [http://www.cuahsi.org](http://www.cuahsi.org)) Hydrologic Information System (HIS) is comprised of databases and servers, connected through web services, to client applications, allowing for for the publication, discovery and access of data. The CUASHI HIS tools have been under development and deployment for several years and together present a relatively complete software “stack” that supports the consistent storage and publication of hydrologic and other environmental observation data.  
 
@@ -42,6 +42,6 @@ This community portal has been set up to host the source code for all of the Hyd
 
 This project is receiving or has received support from a number of agencies and complementary efforts including:  
 
-![cuahsi_logo_sm.gif](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119325 "cuahsi_logo_sm.gif") ![inra.gif](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119363 "inra.gif") ![nsf.gif](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119364 "nsf.gif")  
+![cuahsi_logo_sm.gif](https://github.com/CUAHSI/HydroServer/blob/master/docs/Home_cuahsi_logo_sm.gif?raw=true) ![inra.gif](https://github.com/CUAHSI/HydroServer/blob/master/docs/Home_inra.gif?raw=true) ![nsf.gif](https://github.com/CUAHSI/HydroServer/blob/master/docs/Home_nsf.gif?raw=true)  
 
 This material is based upon work supported by the National Science Foundation Grant EAR 0622374\. Any opinions, fndings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
