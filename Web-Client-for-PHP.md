@@ -142,5 +142,3 @@ Fix warnings and notices in code **<span style="color:#ff0000">some warnings sti
 
 Add Link on the help page  
 Web services API for data editing from HydroPad **<span style="color:#ff0000">work in progress, additional testing needed</span>**
-
-</div>
