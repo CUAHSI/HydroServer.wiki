@@ -1,4 +1,4 @@
-[Getting HydroServer](/Getting-HydroServer), [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home), [Training Materials](/wikipage?title=Training%20Materials&referringTitle=Home)
+[Getting HydroServer](/CUAHSI/HydroServer/wiki/Getting-HydroServer), [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home), [Training Materials](/wikipage?title=Training%20Materials&referringTitle=Home)
 
 * * *
 
