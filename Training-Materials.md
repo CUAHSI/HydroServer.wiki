@@ -24,5 +24,5 @@ The following presentations were given during the HydroServer training workshop 
 * Presentation 1 - Introduction to HydroServer [CUAHSI_2010_Presentation1.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training%20Materials_CUAHSI_2010_Presentation1.pptx?raw=true)
 * Presentation 2 - Setting up a HydroServer [CUAHSI_2010_Presentation2.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training%20Materials_CUAHSI_2010_Presentation2.pptx?raw=true)
 * Presentation 3 - Using a HydroServer [CUAHSI_2010_Presentation3.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training%20Materials_CUAHSI_2010_Presentation3.pptx?raw=true)
-* Presentation 4 - HydroServer Collaborative Website [CUAHSI_2010_Presentation4.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training Materials_CUAHSI_2010_Presentation4.pptx?raw=true)
-* Presentation 5 - Future of HydroServer [CUAHSI_2010_Presentation5.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training Materials_CUAHSI_2010_Presentation5.pptx?raw=true)
+* Presentation 4 - HydroServer Collaborative Website [CUAHSI_2010_Presentation4.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training%20Materials_CUAHSI_2010_Presentation4.pptx?raw=true)
+* Presentation 5 - Future of HydroServer [CUAHSI_2010_Presentation5.pptx](https://github.com/CUAHSI/HydroServer/blob/master/docs/Training%20Materials_CUAHSI_2010_Presentation5.pptx?raw=true)
