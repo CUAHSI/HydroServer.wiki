@@ -21,7 +21,7 @@ Develop a PHP web application with the following functions:
 
 Home Page (his/client) **done**
 
-*Navigation in sidebar **done**
+* Navigation in sidebar **done**
 
 User Management **done**
 
