@@ -26,4 +26,4 @@ Wiki link: [release:83377]
 
 # RELEASE NOTES
 The most recent depolyments for each of the HydroServer software components are listed above. Please refer to the [Documentation](Documentation) page for installation instructions within the software manuals for each HydroServer component. 
-Please visit the page for [Documentation](Documentation) information about new features added to the above components and bugs/issues that have been fixed.
+Please visit the page for [Release Notes](Release Notes) information about new features added to the above components and bugs/issues that have been fixed.
