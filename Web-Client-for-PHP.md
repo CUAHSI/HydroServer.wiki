@@ -25,37 +25,37 @@ Home Page (his/client) **done**
 
 User Management **done**
 
-    Add a new user **done**
+* Add a new user **done**
 
-    Change user's password **done**
+* Change user's password **done**
 
-    Change user's authority **done**
+* Change user's authority **done**
 
-    Remove existing user **done**
+* Remove existing user **done**
 
 Database Management
 
-    Add a new Site **done**
+* Add a new Site **done**
 
 Add Data values
 
-    Add a single value **done**
+* Add a single value **done**
 
-    Add multiple values **done**
+* Add multiple values **done**
 
 View Data (accessible to public)
 
-    View sites in map **done**
+* View sites in map **done**
 
-    Search by geographic location **done**
+* Search by geographic location **done**
 
-    View site details **done**
+* View site details **done**
 
-    View data plot (graph) - single variable and method **done**
+* View data plot (graph) - single variable and method **done**
 
-    View data table **done**
+* View data table **done**
 
-    Export data to CSV file **done**
+* Export data to CSV file **done**
 
 WaterOneFlow web services for HydroDesktop, HIS Central and HydroExcel **done**
 
@@ -65,39 +65,39 @@ Detailed testing on the MOSS site **done**
 
 Help Center (/his/client/help.php)
 
-    Link to Issue tracker on hydroserverlite.codeplex.com, Link to software download page (for deployment) **done**
+* Link to Issue tracker on hydroserverlite.codeplex.com, Link to software download page (for deployment) **done**
 
-    Add explanation how to post an issue **done**
+* Add explanation how to post an issue **done**
 
 Integrate with the Wordpress blog
 
-    Integrate with login on the blog. User with blog login is logged in on the data explorer **not required, separate project**
+* Integrate with login on the blog. User with blog login is logged in on the data explorer **not required, separate project**
 
 Database Management
 
-    Manage default settings
+* Manage default settings
 
-       (vertical datum, time zone, spatial reference, site comments) **done**
+  * (vertical datum, time zone, spatial reference, site comments) **done**
 
-    Add a new Method - **done**
+* Add a new Method - **done**
 
-       Manage types for a method **done**
+   * Manage types for a method **done**
 
-    Add a new type (variable) **done**
+   * Add a new type (variable) **done**
 
-    Edit existing method **done**
+   * Edit existing method **done**
 
-    Edit existing type **done**
+   * Edit existing type **done**
 
-    Add a site - upload picture **done**
+   * Add a site - upload picture **done**
 
-    Edit an existing site **done**
+   * Edit an existing site **done**
 
-       change site comments, change site picture **done**
+      * change site comments, change site picture **done**
 
 Add Data values **done**
 
-    Upload values from a CSV file **done**
+* Upload values from a CSV file **done**
 
     Documentation on creating the CSV file **done**
 
