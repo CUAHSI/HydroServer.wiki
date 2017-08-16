@@ -1,6 +1,4 @@
-<div class="wikidoc">
-
-[Getting HydroServer](/wikipage?title=Getting%20HydroServer&referringTitle=Home), [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home), [Training Materials](/wikipage?title=Training%20Materials&referringTitle=Home)
+[Getting HydroServer](/Getting-HydroServer), [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home), [Training Materials](/wikipage?title=Training%20Materials&referringTitle=Home)
 
 * * *
 
@@ -51,5 +49,3 @@ This project is receiving or has received support from a number of agencies and
 ![cuahsi_logo_sm.gif](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119325 "cuahsi_logo_sm.gif") ![inra.gif](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119363 "inra.gif") ![nsf.gif](http://i3.codeplex.com/download?ProjectName=hydroserver&DownloadId=119364 "nsf.gif")  
 
 This material is based upon work supported by the National Science Foundation Grant EAR 0622374\. Any opinions, fndings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
-
-</div>
