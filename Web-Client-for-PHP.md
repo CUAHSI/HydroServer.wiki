@@ -99,41 +99,41 @@ Add Data values **done**
 
 * Upload values from a CSV file **done**
 
-    Documentation on creating the CSV file **done**
+* Documentation on creating the CSV file **done**
 
-    Edit data values (access from view - site details - table) **done**
+* Edit data values (access from view - site details - table) **done**
 
 View Data (accessible to public)
 
-    View site details - show picture of site **done**
+* View site details - show picture of site **done**
 
-    View data plot (graph) - show two variables **not done, out of scope or HydroServerLite specification**
+* View data plot (graph) - show two variables **not done, out of scope or HydroServerLite specification**
 
 Deployment
 
-    Create deployment and installation instructions - on the codeplex site **done**
+* Create deployment and installation instructions - on the codeplex site **done**
 
-    Move configuration settings to a single configuration file **done**
+* Move configuration settings to a single configuration file **done**
 
-    Create script for populating an empty database with tables **done**
+* Create script for populating an empty database with tables **done**
 
-    Test on multiple webhosting sites (Godaddy, free web hosting, hostgator) **done**
+* Test on multiple webhosting sites (Godaddy, free web hosting, hostgator) **done**
 
 Integration with CUAHSI HIS
 
-    Page for registering at HIS Central - Add Documentation on help page **done**
+* Page for registering at HIS Central - Add Documentation on help page **done**
 
-    Page for updating HIS Central - Add Documentation on help page **done**
+* Page for updating HIS Central - Add Documentation on help page **done**
 
 Internationalization
 
-    Support for international place names and UTF-8 character set **done**
+* Support for international place names and UTF-8 character set **done**
 
 Advanced Testing
 
-    Fix warnings and notices in code **some warnings still exist**  
+* Fix warnings and notices in code **some warnings still exist**  
 
-    Connecting with HydroDesktop and HIS Central **done**
+* Connecting with HydroDesktop and HIS Central **done**
 
-      Add Link on the help page  
-      Web services API for data editing from HydroPad **work in progress, additional testing needed**
+     * Add Link on the help page  
+     * Web services API for data editing from HydroPad **work in progress, additional testing needed**
