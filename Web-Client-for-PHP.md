@@ -19,126 +19,121 @@ Develop a PHP web application with the following functions:
 
 **Milestones for version 1 - June 18, 2012**
 
-Home Page (his/client) **<span style="color:#008000">done</span>**
+Home Page (his/client) **done**
 
-Navigation in sidebar**<span style="color:#008000">done</span>****<span style="color:#008000">  
-</span>**
+    Navigation in sidebar **done**
 
-User Management **<span style="color:#008000">done</span>**
+User Management **done**
 
-Add a new user **<span style="color:#008000">done</span>**
+    Add a new user **done**
 
-Change user's password **<span style="color:#008000">done</span>**
+    Change user's password **done**
 
-Change user's authority **<span style="color:#008000">done</span>**
+    Change user's authority **done**
 
-Remove existing user **<span style="color:#008000">done</span>**
+    Remove existing user **done**
 
 Database Management
 
-Add a new Site**<span style="color:#008000">done</span>**
+    Add a new Site **done**
 
 Add Data values
 
-Add a single value **<span style="color:#008000">done</span>**
+    Add a single value **done**
 
-Add multiple values**<span style="color:#008000">done</span>**
+    Add multiple values **done**
 
 View Data (accessible to public)
 
-View sites in map **<span style="color:#008000">done</span>**
+    View sites in map **done**
 
-Search by geographic location **<span style="color:#008000">done</span>**
+    Search by geographic location **done**
 
-View site details**<span style="color:#008000">done</span>**
+    View site details **done**
 
-View data plot (graph) - single variable and method **<span style="color:#008000">done</span>**
+    View data plot (graph) - single variable and method **done**
 
-View data table **<span style="color:#008000">done</span>**
+    View data table **done**
 
-Export data to CSV file **<span style="color:#008000">done</span>**
+    Export data to CSV file **done**
 
-<span style="color:#000000">WaterOneFlow web services for HydroDesktop, HIS Central and HydroExcel</span> **<span style="color:#008000">done</span>**
+WaterOneFlow web services for HydroDesktop, HIS Central and HydroExcel **done**
 
-<span style="color:#000000">Detailed testing on the MOSS site</span>** <span style="color:#008000"></span> ****<span style="color:#008000">done</span>**
+Detailed testing on the MOSS site **done**
 
 **Milestones for version 2 - July 18, 2012**
 
 Help Center (/his/client/help.php)
 
-Link to Issue tracker on hydroserverlite.codeplex.com, Link to software download page (for deployment) **<span style="color:#008000">done</span>**
+    Link to Issue tracker on hydroserverlite.codeplex.com, Link to software download page (for deployment) **done**
 
-Add explanation how to post an issue **<span style="color:#008000">done</span>**
+    Add explanation how to post an issue **done**
 
 Integrate with the Wordpress blog
 
-Integrate with login on the blog. User with blog login is logged in on the data explorer **<span style="color:#ff0000">not required, separate project</span>**
+    Integrate with login on the blog. User with blog login is logged in on the data explorer **not required, separate project**
 
 Database Management
 
-Manage default settings
+    Manage default settings
 
-(vertical datum, time zone, spatial reference, site comments) **<span style="color:#008000">done</span>**
+       (vertical datum, time zone, spatial reference, site comments) **done**
 
-Add a new Method - **<span style="color:#008000">done</span>**
+    Add a new Method - **done**
 
-Manage types for a method **<span style="color:#008000">done</span>**
+       Manage types for a method **done**
 
-Add a new type (variable) **<span style="color:#008000">done</span>**
+    Add a new type (variable) **done**
 
-Edit existing method **<span style="color:#008000">done</span>**
+    Edit existing method **done**
 
-Edit existing type **<span style="color:#008000">done</span>**
+    Edit existing type **done**
 
-Add a site - upload picture **<span style="color:#008000">done</span>**
+    Add a site - upload picture **done**
 
-Edit an existing site **<span style="color:#008000">done</span>**
+    Edit an existing site **done**
 
-change site comments, change site picture **<span style="color:#008000">done</span>**
+       change site comments, change site picture **done**
 
-Add Data values **<span style="color:#008000">done</span>**
+Add Data values **done**
 
-Upload values from a CSV file **<span style="color:#008000">done</span>**
+    Upload values from a CSV file **done**
 
-Documentation on creating the CSV file **<span style="color:#008000">done</span>**
+    Documentation on creating the CSV file **done**
 
-Edit data values (access from view - site details - table) **<span style="color:#008000">done</span>**
+    Edit data values (access from view - site details - table) **done**
 
 View Data (accessible to public)
 
-View site details - show picture<span style="color:#ff0000"> <span style="color:#000000">of site</span></span>**<span style="color:#ff0000"></span>**  
-**<span style="color:#008000">done</span>**
+    View site details - show picture of site **done**
 
-View data plot (graph) - show two variables **<span style="color:#ff0000">not done, out of scope or HydroServerLite specification  
-</span>**
+    View data plot (graph) - show two variables **not done, out of scope or HydroServerLite specification**
 
 Deployment
 
-Create deployment and installation instructions - on the codeplex site **<span style="color:#008000">done</span>**
+    Create deployment and installation instructions - on the codeplex site **done**
 
-Move configuration settings to a single configuration file **<span style="color:#008000">done</span>**
+    Move configuration settings to a single configuration file **done**
 
-Create script for populating an empty database with tables **<span style="color:#008000">done</span>**
+    Create script for populating an empty database with tables **done**
 
-Test on multiple webhosting sites (Godaddy, free web hosting, hostgator) **<span style="color:#008000">done</span>**
+    Test on multiple webhosting sites (Godaddy, free web hosting, hostgator) **done**
 
 Integration with CUAHSI HIS
 
-Page for registering at HIS Central - Add Documentation on help page **<span style="color:#008000">done (hydroserverlite.codeplex.com/documentation)  
-</span>**
+    Page for registering at HIS Central - Add Documentation on help page **done**
 
-Page for updating HIS Central - Add Documentation on help page  
-**<span style="color:#008000">(hydroserverlite.codeplex.com/documentation)</span>**
+    Page for updating HIS Central - Add Documentation on help page **done**
 
 Internationalization
 
-      Support for international place names and UTF-8 character set **<span style="color:#008000">done</span>**
+    Support for international place names and UTF-8 character set **done**
 
 Advanced Testing
 
-Fix warnings and notices in code **<span style="color:#ff0000">some warnings still exist</span>**  
+    Fix warnings and notices in code **some warnings still exist**  
 
-  Connecting with HydroDesktop and HIS Central **<span style="color:#008000">done</span>**
+    Connecting with HydroDesktop and HIS Central **done**
 
-Add Link on the help page  
-Web services API for data editing from HydroPad **<span style="color:#ff0000">work in progress, additional testing needed</span>**
+      Add Link on the help page  
+      Web services API for data editing from HydroPad **work in progress, additional testing needed**
