@@ -1,5 +1,3 @@
-# Training Materials
-
 ## 2012 Software Tools for Sensor Networks
 The following set of presentations and exercises were given during the joint LTER/DataONE Software Tools for Sensor Networks workshop hosted at the LTER Network Office in Albuquerque, NM May 1-4, 2012.
 * Presentation 1 - Introduction to CUAHSI HIS [Presentation1-IntroductiontoCUAHSIHIS.pptx](Training Materials_Presentation1-IntroductiontoCUAHSIHIS.pptx)
