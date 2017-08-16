@@ -18,10 +18,15 @@ Develop a PHP web application with the following functions:
 5) Web service API (application programming interface) for reading and writing data values on the server by HydroDesktop and iPad.
 
 **Milestones for version 1 - June 18, 2012**
+
 Home Page (his/client) **done**
+
     Navigation in sidebar **done**
+
 User Management **done**
+
     Add a new user **done**
+
     Change user's password **done**
 
     Change user's authority **done**
