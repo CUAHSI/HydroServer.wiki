@@ -1,6 +1,5 @@
 [Getting HydroServer](Getting-HydroServer), [Presentations and Publications](Presentations-and-Publications), [Training Materials](Training-Materials)
 
-# Getting HydroServer
 This page gives instructions on how to access the source code for HydroServer applications.  If you want to download the executable installers, please visit the [Downloads](Downloads) page.
 
 ## Downloading Code and Binaries Using Subversion Client
