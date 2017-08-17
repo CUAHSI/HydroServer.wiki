@@ -1,4 +1,5 @@
 ![](https://github.com/CUAHSI/HydroServer/blob/master/docs/HydroServer%20Map_hydroservermap.jpg?raw=true)
+
 The HydroServer Map is a Web application that was created for visualizing within a web browser the GIS and observational data services that have been published for a particular region or experimental watershed on a HydroServer. It was developed using the ESRI ArcGIS Server Application Developer's Framework and requires ArcGIS Server 9.3.1.
 
 ## Software Manual
